@@ -60,7 +60,7 @@ if (
     !(previousButton instanceof HTMLButtonElement) ||
     !(nextButton instanceof HTMLButtonElement)
 ) {
-    throw new Error("Nedostaju elementi potrebni za galeriju uređenja.");
+    throw new Error("Nedostaju elementi potrebni za galeriju projekata uređenja poslovnog prostora.");
 }
 
 const galleryModal = bootstrap.Modal.getOrCreateInstance(modalElement);

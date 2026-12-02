@@ -330,15 +330,15 @@ p{
 }
 
 .event-card--wedding {
-    background-image: url('../slike_cvecara/greenfeel slike svadbe/IMG_0439.jpeg');
+    background-image: url('../slike_cvecara/Prilike/greenfeel%20slike%20svadbe%20_%20razno/IMG_0439.jpeg');
 }
 
 .event-card--birthday {
-    background-image: url('../slike_cvecara/greenfeel slike svadbe/IMG_7027.jpeg');
+    background-image: url('../slike_cvecara/Prilike/greenfeel%20slike%20svadbe%20_%20razno/IMG_7027.jpeg');
 }
 
 .event-card--business {
-    background-image: url('../slike_cvecara/greenfeel slike svadbe/IMG_0466.jpeg');
+    background-image: url('../slike_cvecara/Prilike/greenfeel%20slike%20svadbe%20_%20razno/IMG_0466.jpeg');
 }
 
 .event-card-content {
@@ -449,6 +449,98 @@ p{
     color: #fff;
 }
 
+.navbar-greenfeel .nav-item-occasions {
+    position: relative;
+}
+
+.navbar-greenfeel .occasion-nav-control {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-greenfeel .occasion-nav-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: #fff;
+}
+
+.navbar-greenfeel .occasion-nav-toggle:hover,
+.navbar-greenfeel .occasion-nav-toggle:focus-visible {
+    background-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 0 0.75rem rgba(180, 235, 190, 0.2);
+}
+
+.occasion-nav-chevron {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-0.1rem) rotate(45deg);
+    transition: transform 0.18s ease;
+}
+
+.occasion-nav-toggle[aria-expanded="true"] .occasion-nav-chevron {
+    transform: translateY(0.1rem) rotate(225deg);
+}
+
+.navbar-greenfeel .occasion-nav-menu {
+    position: absolute;
+    top: calc(100% - 0.1rem);
+    left: 0;
+    z-index: 1021;
+    min-width: 12rem;
+    margin: 0;
+    padding: 0.45rem;
+    list-style: none;
+    background: linear-gradient(145deg, #15552c, #1f6f3a);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.6rem 1.4rem rgba(10, 45, 24, 0.35), 0 0 0.6rem rgba(145, 220, 161, 0.16);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-0.25rem);
+    transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+}
+
+@media (min-width: 992px) {
+    .navbar-greenfeel .nav-item-occasions:hover > .occasion-nav-menu,
+    .navbar-greenfeel .nav-item-occasions:focus-within > .occasion-nav-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+.navbar-greenfeel .nav-item-occasions:hover > .occasion-nav-menu,
+.navbar-greenfeel .nav-item-occasions:focus-within > .occasion-nav-menu {
+    pointer-events: auto;
+}
+
+.navbar-greenfeel .occasion-nav-link {
+    display: block;
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.45rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.navbar-greenfeel .occasion-nav-link:hover,
+.navbar-greenfeel .occasion-nav-link:focus-visible {
+    background-color: rgba(255, 255, 255, 0.13);
+    box-shadow: 0 0 0.8rem rgba(180, 235, 190, 0.2);
+    color: #fff;
+    transform: translateX(4px);
+}
+
 .navbar-greenfeel .nav-link-contact {
     background-color: #fff;
     color: #1f6f3a;
@@ -483,9 +575,67 @@ p{
         border-radius: 0.5rem;
     }
 
+    .navbar-greenfeel .occasion-nav-menu {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        max-height: 0;
+        overflow: hidden;
+        margin: 0;
+        padding: 0 0.45rem;
+        border-radius: 0.65rem;
+        pointer-events: none;
+        transform: translateY(-0.25rem);
+        transition: max-height 0.2s ease, opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+    }
+
+    .navbar-greenfeel .nav-item-occasions.is-open > .occasion-nav-menu {
+        max-height: 15rem;
+        padding: 0.35rem 0.45rem 0.45rem;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .navbar-greenfeel .occasion-nav-control {
+        width: 100%;
+    }
+
+    .navbar-greenfeel .occasion-nav-control > .nav-link {
+        flex: 1;
+    }
+
+    .navbar-greenfeel .occasion-nav-toggle {
+        display: inline-flex;
+    }
+
+    .navbar-greenfeel .occasion-nav-link {
+        padding: 0.45rem 0.75rem;
+    }
+
     .navbar-greenfeel .nav-link-contact {
         margin-top: 0.25rem;
         text-align: center;
+    }
+}
+
+#vencanja,
+#krstenja,
+#rodjendani {
+    scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-greenfeel .occasion-nav-menu,
+    .navbar-greenfeel .occasion-nav-link,
+    .navbar-greenfeel .occasion-nav-toggle,
+    .navbar-greenfeel .occasion-nav-chevron {
+        transition: none;
+    }
+
+    .navbar-greenfeel .occasion-nav-menu {
+        transform: none;
     }
 }
 /* 
