@@ -7,7 +7,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../js/occasion-dropdown.js" defer></script>
+    <script src="../js/navbar-dropdowns.js" defer></script>
     <link rel="stylesheet" href="../css/stil.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -126,22 +126,50 @@
             </button>
             <div id="navbarCollapse" class="collapse navbar-collapse">
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-                    <li class="nav-item nav-item-occasions">
-                        <div class="occasion-nav-control">
+                    <li class="nav-item nav-item-dropdown" data-dropdown-label="Prilike">
+                        <div class="nav-dropdown-control">
                             <a href="prilike.html" class="nav-link">Prilike</a>
-                            <button class="occasion-nav-toggle" type="button" aria-expanded="false" aria-controls="occasionNavMenu" aria-label="Otvori podmeni Prilike">
-                                <span class="occasion-nav-chevron" aria-hidden="true"></span>
+                            <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="occasionNavMenu" aria-label="Otvori podmeni Prilike">
+                                <span class="nav-dropdown-chevron" aria-hidden="true"></span>
                             </button>
                         </div>
-                        <ul id="occasionNavMenu" class="occasion-nav-menu" aria-label="Prilike">
-                            <li><a class="occasion-nav-link" href="prilike.html#vencanja">Venčanja</a></li>
-                            <li><a class="occasion-nav-link" href="prilike.html#krstenja">Krštenja</a></li>
-                            <li><a class="occasion-nav-link" href="prilike.html#rodjendani">Rođendani</a></li>
-                            <li><a class="occasion-nav-link" href="prilike.html">Poslovni</a></li>
+                        <ul id="occasionNavMenu" class="nav-dropdown-menu" aria-label="Prilike">
+                            <li><a class="nav-dropdown-link" href="prilike.html#vencanja">Venčanja</a></li>
+                            <li><a class="nav-dropdown-link" href="prilike.html#krstenja">Krštenja</a></li>
+                            <li><a class="nav-dropdown-link" href="prilike.html#rodjendani">Rođendani</a></li>
+                            <li><a class="nav-dropdown-link" href="prilike.html">korporativne proslave</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a href="Asortiman.html" class="nav-link">Asortiman</a></li>
-                    <li class="nav-item"><a href="usluge.html" class="nav-link">Usluge</a></li>
+                    <li class="nav-item nav-item-dropdown" data-dropdown-label="Asortiman">
+                        <div class="nav-dropdown-control">
+                            <a href="Asortiman.html" class="nav-link">Asortiman</a>
+                            <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="assortmentNavMenu" aria-label="Otvori podmeni Asortiman">
+                                <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <ul id="assortmentNavMenu" class="nav-dropdown-menu" aria-label="Asortiman">
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Buketi</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Aranžmani</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Saksijsko cveće</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Rezano cveće</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Prirodni sapuni</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Večno cveće</a></li>
+                            <li><a class="nav-dropdown-link" href="Asortiman.html">Pottery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item nav-item-dropdown" data-dropdown-label="Usluge">
+                        <div class="nav-dropdown-control">
+                            <a href="usluge.html" class="nav-link">Usluge</a>
+                            <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="servicesNavMenu" aria-label="Otvori podmeni Usluge">
+                                <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <ul id="servicesNavMenu" class="nav-dropdown-menu" aria-label="Usluge">
+                            <li><a class="nav-dropdown-link" href="uredjenje_poslovnih_dvorista.html">Uređenje poslovnih dvorišta</a></li>
+                            <li><a class="nav-dropdown-link" href="uredjenje_poslovnih_dvorista.html">Ozelenjavanje enterijera</a></li>
+                            <li><a class="nav-dropdown-link" href="prilike.html">Dekoracija događaja</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a href="o_nama.html" class="nav-link">O nama</a></li>
                     <li class="nav-item"><a href="contact_forma.html" class="nav-link nav-link-contact">Kontakt</a></li>
                 </ul>

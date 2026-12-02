@@ -449,16 +449,16 @@ p{
     color: #fff;
 }
 
-.navbar-greenfeel .nav-item-occasions {
+.navbar-greenfeel .nav-item-dropdown {
     position: relative;
 }
 
-.navbar-greenfeel .occasion-nav-control {
+.navbar-greenfeel .nav-dropdown-control {
     display: flex;
     align-items: center;
 }
 
-.navbar-greenfeel .occasion-nav-toggle {
+.navbar-greenfeel .nav-dropdown-toggle {
     display: none;
     align-items: center;
     justify-content: center;
@@ -471,13 +471,13 @@ p{
     color: #fff;
 }
 
-.navbar-greenfeel .occasion-nav-toggle:hover,
-.navbar-greenfeel .occasion-nav-toggle:focus-visible {
+.navbar-greenfeel .nav-dropdown-toggle:hover,
+.navbar-greenfeel .nav-dropdown-toggle:focus-visible {
     background-color: rgba(255, 255, 255, 0.14);
     box-shadow: 0 0 0.75rem rgba(180, 235, 190, 0.2);
 }
 
-.occasion-nav-chevron {
+.nav-dropdown-chevron {
     width: 0.5rem;
     height: 0.5rem;
     border-right: 1.5px solid currentColor;
@@ -486,11 +486,11 @@ p{
     transition: transform 0.18s ease;
 }
 
-.occasion-nav-toggle[aria-expanded="true"] .occasion-nav-chevron {
+.nav-dropdown-toggle[aria-expanded="true"] .nav-dropdown-chevron {
     transform: translateY(0.1rem) rotate(225deg);
 }
 
-.navbar-greenfeel .occasion-nav-menu {
+.navbar-greenfeel .nav-dropdown-menu {
     position: absolute;
     top: calc(100% - 0.1rem);
     left: 0;
@@ -510,20 +510,20 @@ p{
 }
 
 @media (min-width: 992px) {
-    .navbar-greenfeel .nav-item-occasions:hover > .occasion-nav-menu,
-    .navbar-greenfeel .nav-item-occasions:focus-within > .occasion-nav-menu {
+    .navbar-greenfeel .nav-item-dropdown:hover > .nav-dropdown-menu,
+    .navbar-greenfeel .nav-item-dropdown:focus-within > .nav-dropdown-menu {
         opacity: 1;
         visibility: visible;
         transform: translateY(0);
     }
 }
 
-.navbar-greenfeel .nav-item-occasions:hover > .occasion-nav-menu,
-.navbar-greenfeel .nav-item-occasions:focus-within > .occasion-nav-menu {
+.navbar-greenfeel .nav-item-dropdown:hover > .nav-dropdown-menu,
+.navbar-greenfeel .nav-item-dropdown:focus-within > .nav-dropdown-menu {
     pointer-events: auto;
 }
 
-.navbar-greenfeel .occasion-nav-link {
+.navbar-greenfeel .nav-dropdown-link {
     display: block;
     padding: 0.55rem 0.75rem;
     border-radius: 0.45rem;
@@ -533,8 +533,8 @@ p{
     transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 }
 
-.navbar-greenfeel .occasion-nav-link:hover,
-.navbar-greenfeel .occasion-nav-link:focus-visible {
+.navbar-greenfeel .nav-dropdown-link:hover,
+.navbar-greenfeel .nav-dropdown-link:focus-visible {
     background-color: rgba(255, 255, 255, 0.13);
     box-shadow: 0 0 0.8rem rgba(180, 235, 190, 0.2);
     color: #fff;
@@ -575,7 +575,7 @@ p{
         border-radius: 0.5rem;
     }
 
-    .navbar-greenfeel .occasion-nav-menu {
+    .navbar-greenfeel .nav-dropdown-menu {
         position: static;
         width: 100%;
         min-width: 0;
@@ -589,8 +589,8 @@ p{
         transition: max-height 0.2s ease, opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
     }
 
-    .navbar-greenfeel .nav-item-occasions.is-open > .occasion-nav-menu {
-        max-height: 15rem;
+    .navbar-greenfeel .nav-item-dropdown.is-open > .nav-dropdown-menu {
+        max-height: 20rem;
         padding: 0.35rem 0.45rem 0.45rem;
         opacity: 1;
         visibility: visible;
@@ -598,19 +598,19 @@ p{
         transform: translateY(0);
     }
 
-    .navbar-greenfeel .occasion-nav-control {
+    .navbar-greenfeel .nav-dropdown-control {
         width: 100%;
     }
 
-    .navbar-greenfeel .occasion-nav-control > .nav-link {
+    .navbar-greenfeel .nav-dropdown-control > .nav-link {
         flex: 1;
     }
 
-    .navbar-greenfeel .occasion-nav-toggle {
+    .navbar-greenfeel .nav-dropdown-toggle {
         display: inline-flex;
     }
 
-    .navbar-greenfeel .occasion-nav-link {
+    .navbar-greenfeel .nav-dropdown-link {
         padding: 0.45rem 0.75rem;
     }
 
@@ -627,14 +627,14 @@ p{
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .navbar-greenfeel .occasion-nav-menu,
-    .navbar-greenfeel .occasion-nav-link,
-    .navbar-greenfeel .occasion-nav-toggle,
-    .navbar-greenfeel .occasion-nav-chevron {
+    .navbar-greenfeel .nav-dropdown-menu,
+    .navbar-greenfeel .nav-dropdown-link,
+    .navbar-greenfeel .nav-dropdown-toggle,
+    .navbar-greenfeel .nav-dropdown-chevron {
         transition: none;
     }
 
-    .navbar-greenfeel .occasion-nav-menu {
+    .navbar-greenfeel .nav-dropdown-menu {
         transform: none;
     }
 }

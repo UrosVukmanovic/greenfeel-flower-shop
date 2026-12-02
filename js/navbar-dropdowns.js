@@ -1,17 +1,18 @@
 "use strict";
 
-document.querySelectorAll(".nav-item-occasions").forEach((item) => {
-    const toggle = item.querySelector(".occasion-nav-toggle");
-    const menu = item.querySelector(".occasion-nav-menu");
+document.querySelectorAll(".nav-item-dropdown").forEach((item) => {
+    const label = item.dataset.dropdownLabel;
+    const toggle = item.querySelector(".nav-dropdown-toggle");
+    const menu = item.querySelector(".nav-dropdown-menu");
 
-    if (!(toggle instanceof HTMLButtonElement) || !(menu instanceof HTMLElement)) {
-        throw new Error("Nedostaju elementi potrebni za podmeni Prilike.");
+    if (!label || !(toggle instanceof HTMLButtonElement) || !(menu instanceof HTMLElement)) {
+        throw new Error("Nedostaju elementi potrebni za podmeni navigacije.");
     }
 
     const setOpen = (isOpen) => {
         item.classList.toggle("is-open", isOpen);
         toggle.setAttribute("aria-expanded", String(isOpen));
-        toggle.setAttribute("aria-label", isOpen ? "Zatvori podmeni Prilike" : "Otvori podmeni Prilike");
+        toggle.setAttribute("aria-label", `${isOpen ? "Zatvori" : "Otvori"} podmeni ${label}`);
     };
 
     toggle.addEventListener("click", () => {
